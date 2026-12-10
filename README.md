@@ -44,7 +44,7 @@
 ```
 interactive-dashboard-pbi-beeline/
 ├── README.md
-├── dashboard.pdf
+├── Beeline_Dinamika_bazy.pdf
 ```
 
 ## Примечание
